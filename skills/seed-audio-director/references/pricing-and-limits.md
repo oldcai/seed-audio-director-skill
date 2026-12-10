@@ -24,7 +24,7 @@ Other 「文本朗读」 models in the same menu, same short passage in the test
 
 - Video dub: seconds × 1.
 - Text-only audio: seconds × 0.2, rounded to the nearest credit; the article's 6 s vignette cost 1 credit per take, so count very short clips as 1.
-- SeedTTS 3.0: (seconds ÷ 12, rounded up) × 2. Estimate seconds from the script: Chinese narration runs roughly 4–7 characters per second depending on pace (the article's narration test used about 7).
+- SeedTTS 3.0: (seconds ÷ 12, rounded up) × 2. Estimate seconds from the script: plan on about 5 Chinese characters a second for calm narration, up to about 7 for brisk delivery (the article's narration test), plus roughly 0.5–1 s per sigh, laugh or pause; these are working estimates.
 - Separation: (seconds ÷ 30, rounded up) × 8. The article only gives "about 8 per 30 s"; rounding a 10 s clip up to one 30 s block is our assumption for a safe estimate.
 - Translation: seconds × 0.8 × number of languages.
 - Add re-rolls: for vignettes and tagged lines, plan for 2–3 takes; for video dubs, optional.
