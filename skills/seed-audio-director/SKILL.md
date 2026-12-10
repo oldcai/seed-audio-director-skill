@@ -22,6 +22,8 @@ Ask only for what blocks the prompt; assume the rest and say what you assumed.
 
 - **The scene:** length in seconds; where the listener is (inside the car, behind the door, across the street); what happens in order, with rough times; what the sound passes through (glass, a door, a phone, a radio, a helmet).
 - **Any dialogue:** exact words, who says it, roughly when, through what. If there's none, you will add one (Step 2 explains why).
+
+Missing words are not a blocker. If the user mentions speech but not the words ("the driver says something"), or asks for narration without a script, write a short draft yourself, mark it **draft, replace freely** in the assumptions line, and carry on. Ask first only when the words carry the meaning (a plot line, a product name, a brand claim).
 - **What they don't want.** Default: no background music, no narrator, don't read the instructions aloud.
 - **Optional:** reference audio (how many clips, how long), whether they have built 「我的音色」 (my voice) yet, target languages, whether a face is on screen.
 
@@ -71,7 +73,7 @@ Rules:
 
 ## Step 4: scenario rules
 
-**`video_dub`.** Follow Step 3 as written. Busy, chaotic footage gets a general "battle bed" rather than one sound per action; if the user needs each action matched, switch to `game_sfx`.
+**`video_dub`.** Follow Step 3 as written. Describe sounds, not pictures: the model already sees the clip, so name a visible event only to anchor timing ("when the window comes down"). In the article's test the result came back with a new soundtrack in place of the clip's own audio; to keep part of the original, say so and plan to mix in an editor. Re-rolls are optional here; suggest one or two extra takes only if timing matters. Busy, chaotic footage gets a general "battle bed" rather than one sound per action; if the user needs each action matched, switch to `game_sfx`.
 
 **`game_sfx`.** The trick is in how the clip is recorded, not in the wording. Give a recording plan first:
 - one kind of action per clip (only single shots, only reloads, only footsteps);
@@ -89,7 +91,7 @@ Prompt per clip: only this one sound, its space (「室内短混响」 / 「空�
 
 **`sound_vignette`.** Pin down four things together: the listening position, the order of events, what's between the listener and the sound, and no music / no narrator / don't read the instructions. Warn: on a few-second clip it keeps the **order** but not the exact seconds, and how muffled it sounds varies between runs; it's cheap, so generate 2–3 and keep the best.
 
-**`tts_tagged`.** Output the script one sentence per line, each tag in square brackets directly **before** the sentence it should affect (`[轻笑]那也挺好的。`). Use only tags that appear in the 「音频标签」 panel; the tags confirmed in the article are listed in `templates/tts-tags.md`, and any other tag you suggest gets "(check the panel for this name)". Results are restrained: if an effect doesn't come through, stack two tags pointing the same way (`[疲惫][叹气]`) or generate a couple more times. A line that has to hit an exact second: generate it alone and place it in an editor. If the user mainly wants the cloned voice to sound like them, mention that in the article's side-by-side SeedTTS 3.0 came last on likeness; MiniMax Speech 2.8 HD and Labs V4 in the same menu are worth a blind comparison.
+**`tts_tagged`.** Use the `tts_tagged` version of the output card (a tagged script, not the three paragraphs). Output the script one sentence per line, each tag in square brackets directly **before** the sentence it should affect (`[轻笑]那也挺好的。`). Use only tags that appear in the 「音频标签」 panel; the tags confirmed in the article are listed in `templates/tts-tags.md`, and any other tag you suggest gets "(check the panel for this name)". A tag acts on the sentence after it, so a sigh or laugh lands at the start of that sentence: to put one "in the middle" or "at the end", give it a short sentence of its own there (`[叹气]算了。`); the article doesn't test a tag with no words after it, so don't rely on that. There's no documented speed or length setting: estimate length from the character count (`references/pricing-and-limits.md`), tell the user the range, and adjust the text if the result runs long or short. Results are restrained: if an effect doesn't come through, stack two tags pointing the same way (`[疲惫][叹气]`) or generate a couple more times. A line that has to hit an exact second: generate it alone and place it in an editor. If the user mainly wants the cloned voice to sound like them, mention that in the article's side-by-side SeedTTS 3.0 came last on likeness; MiniMax Speech 2.8 HD and Labs V4 in the same menu are worth a blind comparison.
 
 **`translate_avatar`.** No prompt needed; tick the target languages. Translation replaces the voice but **not the mouth**: with a face in close-up, export the translated audio track (in an editor such as CapCut / 剪映), go back to the digital-human mode, choose the same portrait, 「上传音频」 and generate again so the lips follow the new language. Distant or side-on shots can skip this. This fix works for avatars made from a portrait in Jimeng; the article has no lip fix for live-action footage of a real person, so say that plainly if that's what they have. Warn: translated versions may add shouts where the original was silent; listen to the start and end.
 

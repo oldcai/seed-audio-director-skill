@@ -36,7 +36,7 @@ Fill this after every prompt. Write it in the user's language; both versions are
 
 ___ = ___ 积分（约 ___ 元，按 1 元约 19 积分）
 原文 2026 年 11 月下旬早测版的情况，以产品当前页面为准；以实际扣费为准。
-（纯文字生成会先按 6 分钟预扣，完成后退回差额。）
+（只在「全能配音」不传视频时写这句：会先按 6 分钟预扣，完成后退回差额。）
 
 ### 4. 验收清单
 
@@ -45,6 +45,26 @@ ___ = ___ 积分（约 ___ 元，按 1 元约 19 积分）
 - [ ] 对照要求的时间点，每个事件大概在哪一秒（允许小偏差）。
 - [ ] 台词逐字核对。
 - 哪里不对，告诉我你听到的，我只改对应的那一段。
+
+### `tts_tagged` 用这一版替换第 1、4 部分
+
+**1. 带标签的台词（整块复制粘贴）**
+
+```
+[标签]第一句。
+[标签]第二句。
+……
+```
+
+> 标签只管它后面那一句。想让叹气或轻笑落在某个位置，就在那里起一个短句，把标签放在短句前。没有定时长的开关：按字数估算时长（约每秒 4–7 个字），生成后再增删文字。
+
+**4. 验收清单**
+
+- [ ] 每个标签的效果听出来了吗？没听出来：同方向叠两个标签，或者多生成一两次。
+- [ ] 总时长和你要的差多少？差得多就增删文字。
+- [ ] 开头和结尾有没有多出来的声音？
+- [ ] 台词逐字核对。
+- （纯朗读没有配乐和音效，不需要「音频分离」。）
 
 ---
 
@@ -76,7 +96,7 @@ ___ = ___ 积分（约 ___ 元，按 1 元约 19 积分）
 ### 3. Credit estimate
 
 ___ = ___ credits.
-As tested in the article's late-November 2026 early-access build; check the product's current page. The actual charge is what counts.
+As tested in the article's late-November 2026 early-access build; check the product's current page. The actual charge is what counts. (Only for 「全能配音」 without a video: credits for 6 minutes are held first and the difference refunded.)
 
 ### 4. Acceptance checklist
 
@@ -85,3 +105,7 @@ As tested in the article's late-November 2026 early-access build; check the prod
 - [ ] Check each event against the time you asked for.
 - [ ] Check the dialogue word for word.
 - Tell me what sounds wrong; I'll change only that part of the prompt.
+
+### For `tts_tagged`
+
+Replace part 1 with the tagged script (one sentence per line, tags first, nothing else in the box) and part 4 with: did each tag come through (stack or re-roll if not); is the length close (edit the text); anything extra at the start or end; words checked. No stem separation needed for plain narration.

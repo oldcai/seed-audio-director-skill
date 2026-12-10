@@ -13,7 +13,7 @@
 | a ~6 s sound vignette, text only | 1 credit per take | — | ~0.05 |
 | 「文本朗读」 SeedTTS 3.0 | ~2 credits per ~12 s | ~10 | ~0.5 |
 | 「音频分离」 | ~8 credits per 30 s | ~16 | ~0.8 |
-| 「视频翻译」 | ~0.8 credit / s **per language** | ~46 per language | ~2.4 |
+| 「视频翻译」 | ~0.8 credit / s **per language** (the 58 s test clip: 46 per language) | ~48 per language | ~2.5 |
 | digital human, ~17 s (typed lines or uploaded audio) | 34 credits | ~120 | — |
 | Seedance 2.0 mini video, 720P, 10 s | 60 credits | — | ~3 |
 | Seedream 5.5 image | 4 credits each | — | ~0.2 |
@@ -23,11 +23,12 @@ Other 「文本朗读」 models in the same menu, same short passage in the test
 ## How to estimate
 
 - Video dub: seconds × 1.
-- Text-only audio: seconds × 0.2, rounded up; a vignette of a few seconds is 1 credit.
+- Text-only audio: seconds × 0.2, rounded to the nearest credit; the article's 6 s vignette cost 1 credit per take, so count very short clips as 1.
 - SeedTTS 3.0: (seconds ÷ 12, rounded up) × 2. Estimate seconds from the script: Chinese narration runs roughly 4–7 characters per second depending on pace (the article's narration test used about 7).
-- Separation: (seconds ÷ 30, rounded up) × 8.
+- Separation: (seconds ÷ 30, rounded up) × 8. The article only gives "about 8 per 30 s"; rounding a 10 s clip up to one 30 s block is our assumption for a safe estimate.
 - Translation: seconds × 0.8 × number of languages.
-- Add re-rolls: for vignettes and tagged lines, plan for 2–3 takes.
+- Add re-rolls: for vignettes and tagged lines, plan for 2–3 takes; for video dubs, optional.
+- The up-front hold applies to **「全能配音」 without a video**. The article doesn't say whether 「文本朗读」 holds credits the same way; don't claim it does.
 - Always end with 「以实际扣费为准」 / "the actual charge is what counts".
 
 Worked example (made up): a 12 s subway-platform clip dubbed (12), then separated to check (8), then translated into English and Japanese (12 × 0.8 × 2 ≈ 19) → about 39 credits, roughly RMB 2.

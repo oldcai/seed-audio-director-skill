@@ -18,9 +18,11 @@ Every scenario in the article is a variation on this. The other rule that holds 
 
 | | Seed Audio 1.5 | SeedTTS 3.0 |
 |---|---|---|
-| Released (per the article) | 30 November 2026 | 1 December 2026 |
+| Public release (per the article) | 30 November 2026 | 1 December 2026 |
 | Job | the whole soundtrack of a clip | the delivery of each sentence |
 | Notable | watches the picture; up to 6 reference clips; up to 6 minutes per generation; stem separation; video translation | 1000+ voices, 100+ languages, 17 Chinese dialects, 80+ inline tags (sighs, laughs, pauses) |
+
+The author's tests ran on 27–28 November, on a whitelist early-access build before those public release dates.
 
 ## Where things are (2.1)
 

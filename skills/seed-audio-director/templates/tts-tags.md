@@ -4,7 +4,9 @@
 
 - Mode 「文本朗读」 → model menu → **SeedTTS 3.0** (marked New in the test). Voice: a stock voice or 「我的音色」.
 - The **「音频标签」** button under the input box opens the tag panel: in the test about 33 emotion tags, 30-odd interjection tags and 19 voicing tags, 80+ in all.
-- Put the tag in square brackets **right before** the sentence it should change. Typed Chinese tags are converted into English tag blocks by the app.
+- Put the tag in square brackets **right before** the sentence it should change. You can insert it from the panel or type the exact name in brackets; typed Chinese tags are converted into English tag blocks by the app.
+- A tag colours the sentence after it. For a sigh or laugh at a particular point, start a short sentence there with that tag (`[叹气]算了。`). The article doesn't test a tag with no words after it.
+- There is no documented speed or length control. Estimate length from the character count (roughly 4–7 Chinese characters a second), say the range, and trim or add text after hearing it.
 - Effects are restrained. If one doesn't come through: stack two tags pointing the same way, or generate again (each try is about 2 credits per ~12 s; see `references/pricing-and-limits.md`, dated to the early-access test).
 
 ## Tags confirmed in the article
@@ -24,11 +26,12 @@ Only these five appear in the article. For anything else (angry, whisper, crying
 One sentence per line, tags first, plain words after:
 
 ```
-[疲惫]（这一句要累）
-[若有所思]（这一句在想事情）
-[轻笑]（这一句带一点笑）
-[轻声]（这一句压低收尾）
+[标签]第一句。
+[标签]第二句。
+[标签][同方向的标签]第三句。
 ```
+
+Only the tags and the words go into the box: no notes or other brackets, or they may be read aloud.
 
 Example, new text (not from the article): a shop owner closing up on the last night before the shop shuts for good.
 
