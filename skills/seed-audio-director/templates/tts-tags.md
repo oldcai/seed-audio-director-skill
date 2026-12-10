@@ -6,7 +6,7 @@
 - The **「音频标签」** button under the input box opens the tag panel: in the test about 33 emotion tags, 30-odd interjection tags and 19 voicing tags, 80+ in all.
 - Put the tag in square brackets **right before** the sentence it should change. You can insert it from the panel or type the exact name in brackets; typed Chinese tags are converted into English tag blocks by the app.
 - A tag colours the sentence after it. For a sigh or laugh at a particular point, start a short sentence there with that tag (`[叹气]算了。`). The article doesn't test a tag with no words after it.
-- There is no documented speed or length control. Estimate length from the character count (roughly 4–7 Chinese characters a second), say the range, and trim or add text after hearing it.
+- There is no documented speed or length control. Plan on about 5 Chinese characters a second for calm narration (the article's brisk narration ran about 7), plus roughly 0.5–1 s for each sigh, laugh or `……` pause; these are working estimates, not measurements. Say the range, and trim or add text after hearing it.
 - Effects are restrained. If one doesn't come through: stack two tags pointing the same way, or generate again (each try is about 2 credits per ~12 s; see `references/pricing-and-limits.md`, dated to the early-access test).
 
 ## Tags confirmed in the article

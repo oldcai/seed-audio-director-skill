@@ -56,7 +56,7 @@ ___ = ___ 积分（约 ___ 元，按 1 元约 19 积分）
 ……
 ```
 
-> 标签只管它后面那一句。想让叹气或轻笑落在某个位置，就在那里起一个短句，把标签放在短句前。没有定时长的开关：按字数估算时长（约每秒 4–7 个字），生成后再增删文字。
+> 标签只管它后面那一句。想让叹气或轻笑落在某个位置，就在那里起一个短句，把标签放在短句前。没有定时长的开关：按字数估算时长（平静的旁白按每秒约 5 个字，每个叹气、轻笑、停顿再加 0.5–1 秒，都是估算），生成后再增删文字。
 
 **4. 验收清单**
 
@@ -95,7 +95,7 @@ ___ = ___ 积分（约 ___ 元，按 1 元约 19 积分）
 
 ### 3. Credit estimate
 
-___ = ___ credits.
+___ = ___ credits (about RMB ___, at roughly 19 credits per RMB 1).
 As tested in the article's late-November 2026 early-access build; check the product's current page. The actual charge is what counts. (Only for 「全能配音」 without a video: credits for 6 minutes are held first and the difference refunded.)
 
 ### 4. Acceptance checklist
