@@ -10,7 +10,9 @@ https://x.com/servasyy_ai/status/2127949818421223855
 
 本仓库是对这篇公开文章方法的独立整理和重写，不是原文的翻译或转载，和原作者、和字节跳动都没有关联。
 
-配套讲解视频：（即将上线）
+配套讲解视频，系列「Seed Audio 1.5」共 2 节课（播放列表：https://www.youtube.com/playlist?list=PLAoPd6_V-DHE）：
+- 第 1 节课 一条公式，用文字导演声音：https://youtu.be/WmrGddSwYXo
+- 第 2 节课 不切段一次出，再用标签管住每一句：https://youtu.be/NB7ZR2EMMLk
 
 ## 一条公式
 

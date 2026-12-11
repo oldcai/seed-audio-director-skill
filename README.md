@@ -10,7 +10,9 @@ https://x.com/servasyy_ai/status/2127949818421223855
 
 This repo is an independent, reorganised write-up of the method in that public article, not a translation or copy of it, and not affiliated with the author or with ByteDance.
 
-Companion explainer video: (coming soon)
+Companion explainer videos, the two-lesson series 「Seed Audio 1.5」 (in Chinese; playlist: https://www.youtube.com/playlist?list=PLAoPd6_V-DHE):
+- Lesson 1, one formula to direct sound with text: https://youtu.be/WmrGddSwYXo
+- Lesson 2, long-form in one pass, then SeedTTS 3.0 tags for every line: https://youtu.be/NB7ZR2EMMLk
 
 ## The formula
 
